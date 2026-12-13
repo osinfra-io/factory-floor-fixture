@@ -3,7 +3,7 @@
 
 resource "kubernetes_config_map_v1" "regional" {
   data = {
-    workspace = "floor-test-1797172069"
+    workspace = "floor-test-1797187143"
   }
 
   metadata {
